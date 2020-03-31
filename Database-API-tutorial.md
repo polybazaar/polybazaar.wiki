@@ -13,11 +13,14 @@ Here is an example of a model
 ```java
 public class ModelExample extends Model {
     public static final String COLLECTION = "modelExample";
-    
+
     private String modelExampleId;
     private String name;
+    
+    // won't be mapped to DB because its getter is annotated with @Exclude
     private String excludedField;
-
+    
+    // won't be mapped because it has no getter
     private String useless;
 
     private ModelExample() {}
@@ -34,6 +37,7 @@ public class ModelExample extends Model {
     }
 
     @Override
+    @Exclude
     public String getId() {
         return modelExampleId;
     }
@@ -55,6 +59,5 @@ public class ModelExample extends Model {
     public static Task<ModelExample> fetch(String id) {
         return ModelTransaction.fetch(COLLECTION, id, ModelExample.class);
     }
-}
 
 ```

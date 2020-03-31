@@ -11,19 +11,9 @@ The Firebase API has some requirements for (de)serializing objects:
 Here is an example of a model
 
 ```java
-package ch.epfl.polybazaar;
-
-import com.google.android.gms.tasks.Task;
-import com.google.firebase.firestore.DocumentId;
-import com.google.firebase.firestore.Exclude;
-
-import ch.epfl.polybazaar.database.Model;
-import ch.epfl.polybazaar.database.ModelTransaction;
-
 public class ModelExample extends Model {
     public static final String COLLECTION = "modelExample";
-
-    @DocumentId
+    
     private String modelExampleId;
     private String name;
     private String excludedField;

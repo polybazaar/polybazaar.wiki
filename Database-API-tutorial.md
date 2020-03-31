@@ -61,3 +61,5 @@ public class ModelExample extends Model {
     }
 
 ```
+
+It is a good practice to have a public constant `COLLECTION` with the name of the collection in database. This value can be used to implement a helper method `fetch`. It would be ideal if this method was part of the Model abstract class, but unfortunately there is no easy way to do that in Java.

@@ -1,4 +1,5 @@
 Welcome to the polybazaar wiki!
 
 # Tutorials
-* [Database API tutorial](https://github.com/benoit-maillard/polybazaar/wiki/Database-API-tutorial)
+* [Database tutorial](https://github.com/benoit-maillard/polybazaar/wiki/Database-API-tutorial)
+* [User data tutorial](https://github.com/benoit-maillard/polybazaar/wiki/Using-the-database)

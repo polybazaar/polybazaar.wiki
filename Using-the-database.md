@@ -63,3 +63,6 @@ public class ModelExample extends Model {
 ```
 
 It is a good practice to have a public constant `COLLECTION` with the name of the collection in database. This value can be used to implement a helper method `fetch`. It would be ideal if this method was part of the Model abstract class somehow, but unfortunately there is no simple way to do this kind of things in Java.
+
+### Important
+Make sure to define all getters and their respective attributes in the very same order. Also, it is necessary to make sure that the same order is respected in the constructor; that is in the constructor's parameters, as well as in the assignments of the constructor body. Make sure to use the very same attribute name throughout the model and respect getter naming convention.
